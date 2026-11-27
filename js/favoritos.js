@@ -1,0 +1,2 @@
+
+document.addEventListener('DOMContentLoaded',()=>{let grid=document.getElementById('favorites-grid');if(!grid)return;let ids=getStore('vera-favs');let list=PRODUCTS.filter(p=>ids.includes(p.id));grid.innerHTML=list.length?list.map(productCard).join(''):'<div class="empty-state"><h2>Seus favoritos estão esperando por você</h2><p>Salve aqui as peças que você mais gostou.</p><a class="btn" href="produtos.html">Explorar produtos</a></div>'});
